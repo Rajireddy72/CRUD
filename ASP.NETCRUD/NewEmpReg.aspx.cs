@@ -29,7 +29,7 @@ namespace ASP.NETCRUD
             }
             else
             {
-                args.IsValid = true;
+                //args.IsValid = true;
                 LblMsg.Text = "New Employee is Added..";
             }
         }
